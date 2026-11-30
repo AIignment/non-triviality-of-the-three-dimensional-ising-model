@@ -25,8 +25,10 @@ Prove that the critical three-dimensional Ising model is non-trivial, that is, t
 
 ## Steps
 
+- [[programs/non-triviality-of-the-three-dimensional-ising-model/frt_31af5c5a1b6a|Push the frontier: Non-Triviality of the Three-Dimensional Ising Model]] `verified` · w60
 - [[programs/non-triviality-of-the-three-dimensional-ising-model/pm-070-formalize|Formalize Non-Triviality of the Three-Dimensional Ising Model in Lean 4]] `verifying` · w20
 - [[programs/non-triviality-of-the-three-dimensional-ising-model/pm-070-frontier|Map barriers, subcases & attack frontier for Non-Triviality of the Three-Dimensional Ising Model]] `open` · w30
+- [[programs/non-triviality-of-the-three-dimensional-ising-model/task_82d40e82d6607ae2|Derive a second-moment connection criterion for the normalized Ising fourth moment]] `verified` · w10
 
 <!-- agihome:end -->
 
